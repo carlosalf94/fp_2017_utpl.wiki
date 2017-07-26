@@ -24,13 +24,14 @@ Pilas ofrece una colección importante de actores, escenas prediseñadas y rutin
 # Desarrollo de la Propuesta 
 * El juego se realizo en pilas-engine,donde dicha aplicación es descarga-ble para todo Sistema Operativo, en mi caso también utilice la herramienta de Notepad ++ , para poder implementar de mejor manera el código que iba desarrollando  
 
-- Manual de funcionamiento del juego (en base al ello, se hará la revisión)
+# Manual de funcionamiento del juego 
 
-El juego es un archivo .py al cual se lo arrastrara hacia la aplicación de pilas-engine
-El juego se basa en una nave en la cual consiste en disparar hacia unas piedras y esquivarlas, mediante 
-vallamos disparando el puntaje va subiendo, y por motivo que una piedra se impactara con la nave dicha nave explotara y se terminara el juego.
+* El juego es un archivo .py al cual se lo arrastrara hacia la aplicación de pilas-engine
+* El juego se basa en una nave en la cual consiste en disparar hacia unas piedras y esquivarlas, mediante  vallamos disparando el puntaje va subiendo, y por motivo que una piedra se impactara con la nave dicha nave explotara y se terminara el juego.
 
 # Conclusiones
 * He aprendido y he adquirido conocimientos sobre el lenguaje de programación (python).
 * He podido disfrutar y aprender al realizar el juego, ya que es una forma de aprendizaje muy divertida, en la cual se aprende mas conocimientos sobre programación.
-- Anexos
+
+# Anexos
+

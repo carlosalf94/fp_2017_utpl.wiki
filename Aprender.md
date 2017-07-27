@@ -1,4 +1,4 @@
-#  Tema: Nave Espacial en Pilas-Engine
+
 
 #  Objetivos
 
